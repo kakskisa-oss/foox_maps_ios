@@ -1,0 +1,7 @@
+{
+  "appId": "com.foox.maps",
+  "appName": "foox_maps",
+  "webDir": "www",
+  "backgroundColor": "#0a84ff",
+  "ios": { "contentInset": "never", "scrollEnabled": false }
+}
